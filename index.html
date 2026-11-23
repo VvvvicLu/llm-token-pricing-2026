@@ -531,9 +531,9 @@
       <div>
         <h1>大模型 Token 价格与选型对比</h1>
         <div class="meta">
-          <span class="pill" id="review-date">核对日期：2026-11-09</span>
+          <span id="review-date" class="pill">核对日期：2026-11-23</span>
           <span class="pill">单位：每 100 万 token</span>
-          <span class="pill">汇率：1 USD ≈ ¥6.7188（2026-11-09）</span>
+          <span class="pill">汇率：1 USD ≈ ¥6.7120（2026-11-23）</span>
         </div>
       </div>
       <div class="meta">
@@ -547,7 +547,7 @@
   </header>
 
   <main class="wrap">
-    <div class="note"><strong>本轮复核 · 2026-11-09</strong><p>本轮新增 GPT-6.1 Terra（最新发布），补齐公开 Token 价格、缓存、Batch、上下文阶梯与选型说明；其余已公开价表复核后保留。新增标签表示本轮新收录。</p></div>
+    <div class="note"><strong>本轮复核 · 2026-11-23</strong><p>本轮新增 GPT-5.3 Codex（最新发布），并按 OpenAI 现行标准档更新 GPT-6 Astra、GPT-6.1 Sol 与 GPT-6 Luna；其余已公开价表复核后保留。新增标签表示本轮新收录。</p></div>
     <section class="notice" aria-label="计价口径说明">
       <div class="note">
         <strong>价格不是单次对话价格</strong>
@@ -6038,7 +6038,7 @@
           <p>价格变化很快，发布前应按官方页面复核。</p>
         </div>
       </div>
-      <div class="sources"><p>核对日期：2026-11-09（北京时间）。美元兑人民币中间价：1 USD = ¥6.7188；来自 <a href="https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do">国家外汇管理局当日汇率表</a>（100 USD = 671.88 CNY）。人民币约算仅供比较。</p><p>Claude：<a href="https://platform.claude.com/docs/en/about-claude/pricing">https://platform.claude.com/docs/en/about-claude/pricing</a></p>
+      <div class="sources"><p>核对日期：2026-11-23（北京时间）。美元兑人民币中间价：1 USD = ¥6.7120；来自 <a href="https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do">国家外汇管理局当日汇率表</a>（100 USD = 671.20 CNY）。人民币约算仅供比较。</p><p>Claude：<a href="https://platform.claude.com/docs/en/about-claude/pricing">https://platform.claude.com/docs/en/about-claude/pricing</a></p>
 <p>Gemini：<a href="https://ai.google.dev/gemini-api/docs/pricing">https://ai.google.dev/gemini-api/docs/pricing</a> · <a href="https://ai.google.dev/gemini-api/docs/changelog">https://ai.google.dev/gemini-api/docs/changelog</a></p>
 <p>ChatGPT：<a href="https://developers.openai.com/api/docs/pricing">https://developers.openai.com/api/docs/pricing</a></p>
 <p>Qwen：<a href="https://help.aliyun.com/zh/model-studio/model-pricing">https://help.aliyun.com/zh/model-studio/model-pricing</a> · <a href="https://help.aliyun.com/zh/model-studio/context-cache">https://help.aliyun.com/zh/model-studio/context-cache</a> · <a href="https://help.aliyun.com/zh/model-studio/batch-interfaces-compatible-with-openai">https://help.aliyun.com/zh/model-studio/batch-interfaces-compatible-with-openai</a> · <a href="https://help.aliyun.com/zh/model-studio/prime-mode">https://help.aliyun.com/zh/model-studio/prime-mode</a> · <a href="https://help.aliyun.com/zh/model-studio/newly-released-models">https://help.aliyun.com/zh/model-studio/newly-released-models</a></p>
@@ -6053,7 +6053,7 @@
     const vendors = [
   {
     "name": "Claude",
-    "summary": "Anthropic / 美元计价，已按 2026-11-09 官方汇率约算人民币",
+    "summary": "Anthropic / 美元计价，已按 2026-11-23 官方汇率约算人民币",
     "region": "美元 + 约人民币",
     "models": [
       {
@@ -6187,7 +6187,7 @@
   },
   {
     "name": "Gemini",
-    "summary": "Google / 美元计价，已按 2026-11-09 官方汇率约算人民币",
+    "summary": "Google / 美元计价，已按 2026-11-23 官方汇率约算人民币",
     "region": "美元 + 约人民币",
     "models": [
       {
@@ -6301,27 +6301,39 @@
   },
   {
     "name": "ChatGPT",
-    "summary": "OpenAI / 美元计价，已按 2026-11-09 官方汇率约算人民币",
+    "summary": "OpenAI / 美元计价，已按 2026-11-23 官方汇率约算人民币",
     "region": "美元 + 约人民币",
     "models": [
       {
         "tier": "旗舰档",
         "name": "GPT-6 Astra",
-        "input": "≤272K：$10 / 约 ¥67.19；>272K：$20 / 约 ¥134.38",
-        "output": "≤272K：$50 / 约 ¥335.94；>272K：$75 / 约 ¥503.91",
-        "cache": "≤272K 读 $1 / 约 ¥6.72 / 写 $12.5 / 约 ¥83.99；>272K 读 $2 / 约 ¥13.44 / 写 $25 / 约 ¥167.97",
+        "input": "≤272K：$5 / 约 ¥33.56；>272K：$10 / 约 ¥67.12",
+        "output": "≤272K：$25 / 约 ¥167.80；>272K：$37.5 / 约 ¥251.70",
+        "cache": "≤272K 读 $0.5 / 约 ¥3.36 / 写 $6.25 / 约 ¥41.95；>272K 读 $1 / 约 ¥6.71 / 写 $12.5 / 约 ¥83.90",
         "batch": "5折",
         "core": "复杂推理、编程、计算机操作、研究与文档生成。",
         "scene": "高难度端到端工程、研究与专业交付。",
-        "note": "1,050,000 上下文，最大输入 922K、最大输出 128K；输入超过 272K 时整次请求进入长档；Fast 为标准价 2倍。",
+        "note": "1,050,000 上下文，最大输入 922K、最大输出 128K；输入超过 272K 时整次请求进入长档；Fast 为标准价 2倍。标准档价格已按官方现行价表更新。",
         "source": "https://developers.openai.com/api/docs/models/gpt-6-astra"
       },
       {
         "tier": "主力档",
+        "name": "GPT-5.3 Codex（最新发布）",
+        "input": "$3.5 / 约 ¥23.49",
+        "output": "$28 / 约 ¥187.94",
+        "cache": "读取 $0.35 / 约 ¥2.35",
+        "batch": "5折",
+        "core": "面向软件工程的代码生成、代码审查与长程编码 Agent。",
+        "scene": "仓库级改造、代码审查、持续集成与复杂开发任务。",
+        "note": "按 OpenAI 当前 Codex 专项标准价；工具与上下文用量按对应 API 规则计费。",
+        "source": "https://platform.openai.com/pricing/"
+      },
+      {
+        "tier": "主力档",
         "name": "GPT-6.1 Sol（最新发布）",
-        "input": "≤272K：$2 / 约 ¥13.44；>272K：$4 / 约 ¥26.88",
-        "output": "≤272K：$10 / 约 ¥67.19；>272K：$15 / 约 ¥100.78",
-        "cache": "≤272K 读 $0.1 / 约 ¥0.67 / 写 $2.5 / 约 ¥16.80；>272K 读 $0.2 / 约 ¥1.34 / 写 $5 / 约 ¥33.59",
+        "input": "≤272K：$1 / 约 ¥6.71；>272K：$2 / 约 ¥13.42",
+        "output": "≤272K：$5 / 约 ¥33.56；>272K：$7.5 / 约 ¥50.34",
+        "cache": "≤272K 读 $0.05 / 约 ¥0.34 / 写 $1.25 / 约 ¥8.39；>272K 读 $0.1 / 约 ¥0.67 / 写 $2.5 / 约 ¥16.78",
         "batch": "5折（输入、输出、缓存读写）",
         "core": "图文理解、复杂编程、计算机操作与工具协作。",
         "scene": "专业知识工作、交互式 Agent。",
@@ -6355,9 +6367,9 @@
       {
         "tier": "轻量档",
         "name": "GPT-6 Luna（最新发布）",
-        "input": "≤272K：$0.1 / 约 ¥0.67；>272K：$0.2 / 约 ¥1.34",
-        "output": "≤272K：$0.5 / 约 ¥3.36；>272K：$0.75 / 约 ¥5.04",
-        "cache": "≤272K 读 $0.01 / 约 ¥0.07 / 写 $0.125 / 约 ¥0.84；>272K 读 $0.02 / 约 ¥0.13 / 写 $0.25 / 约 ¥1.68",
+        "input": "≤272K：$0.05 / 约 ¥0.34；>272K：$0.1 / 约 ¥0.67",
+        "output": "≤272K：$0.25 / 约 ¥1.68；>272K：$0.375 / 约 ¥2.52",
+        "cache": "≤272K 读 $0.005 / 约 ¥0.03 / 写 $0.0625 / 约 ¥0.42；>272K 读 $0.01 / 约 ¥0.07 / 写 $0.125 / 约 ¥0.84",
         "batch": "5折（输入、输出、缓存读写）",
         "core": "图文理解、结构化输出及工具调用。",
         "scene": "高频分类、批量处理、应用助手。",
@@ -6407,7 +6419,7 @@
   },
   {
     "name": "Qwen",
-    "summary": "阿里云百炼 / 国内人民币（2026-11-09 复核）",
+    "summary": "阿里云百炼 / 国内人民币（2026-11-23 复核）",
     "region": "国内人民币",
     "models": [
       {
@@ -6532,7 +6544,7 @@
   },
   {
     "name": "DeepSeek",
-    "summary": "DeepSeek 官方 / 2026-11-09 复核",
+    "summary": "DeepSeek 官方 / 2026-11-23 复核",
     "region": "国内人民币",
     "models": [
       {
@@ -6575,7 +6587,7 @@
   },
   {
     "name": "Kimi",
-    "summary": "月之暗面 / 国内人民币（2026-11-09 复核）",
+    "summary": "月之暗面 / 国内人民币（2026-11-23 复核）",
     "region": "国内人民币",
     "models": [
       {
@@ -6653,7 +6665,7 @@
   },
   {
     "name": "MiniMax",
-    "summary": "MiniMax / 国内人民币（2026-11-09 复核）",
+    "summary": "MiniMax / 国内人民币（2026-11-23 复核）",
     "region": "国内人民币",
     "models": [
       {
@@ -6707,7 +6719,7 @@
   },
   {
     "name": "GLM",
-    "summary": "智谱 / 国内人民币（2026-11-09 复核）",
+    "summary": "智谱 / 国内人民币（2026-11-23 复核）",
     "region": "国内人民币",
     "models": [
       {
@@ -6797,7 +6809,7 @@
   },
   {
     "name": "MiMo",
-    "summary": "小米 MiMo / 国内人民币（2026-11-09 复核）",
+    "summary": "小米 MiMo / 国内人民币（2026-11-23 复核）",
     "region": "国内人民币",
     "models": [
       {
@@ -6924,7 +6936,7 @@
   },
   {
     "name": "Doubao",
-    "summary": "火山引擎 / 国内人民币（2026-11-09 复核）",
+    "summary": "火山引擎 / 国内人民币（2026-11-23 复核）",
     "region": "国内人民币",
     "models": [
       {
