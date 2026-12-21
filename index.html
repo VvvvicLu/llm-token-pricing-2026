@@ -531,9 +531,9 @@
       <div>
         <h1>大模型 Token 价格与选型对比</h1>
         <div class="meta">
-          <span id="review-date" class="pill">核对日期：2026-12-07</span>
+          <span id="review-date" class="pill">核对日期：2026-12-21</span>
           <span class="pill">单位：每 100 万 token</span>
-          <span class="pill">汇率：1 USD ≈ ¥6.7073（2026-12-07）</span>
+          <span class="pill">汇率：1 USD ≈ ¥6.7060（最近工作日 2026-12-18）</span>
         </div>
       </div>
       <div class="meta">
@@ -547,7 +547,7 @@
   </header>
 
   <main class="wrap">
-    <div class="note"><strong>本轮复核 · 2026-12-07</strong><p>本轮新增 Qwen4-Max（最新发布），并按 Gemini API Pricing 将 Gemini 4 Argon 切换为 12 月 1 日起的正式价；其余已公开价表复核后保留。新增标签表示本轮新收录。</p></div>
+    <div class="note"><strong>本轮复核 · 2026-12-21</strong><p>本轮新增 Gemini 4 Carbon、Neon、Hydrogen，GLM-5.4 与 MiniMax-M4 / M3.1-Flash；Gemini 4 Argon 已转为历史路由对照。新增标签表示本轮新收录。</p></div>
     <section class="notice" aria-label="计价口径说明">
       <div class="note">
         <strong>价格不是单次对话价格</strong>
@@ -6038,7 +6038,7 @@
           <p>价格变化很快，发布前应按官方页面复核。</p>
         </div>
       </div>
-      <div class="sources"><p>核对日期：2026-12-07（北京时间）。美元兑人民币中间价：1 USD = ¥6.7073；来自 <a href="https://www.chinamoney.com.cn/chinese/bkccpr/index.html">中国货币网当日中间价</a>。人民币约算仅供比较。</p><p>Claude：<a href="https://platform.claude.com/docs/en/about-claude/pricing">https://platform.claude.com/docs/en/about-claude/pricing</a></p>
+      <div class="sources"><p>核对日期：2026-12-21（北京时间）。美元兑人民币最近工作日中间价：1 USD = ¥6.7060；来自 <a href="https://www.chinamoney.com.cn/chinese/bkccpr/index.html">中国货币网</a>。人民币约算仅供比较。</p><p>Claude：<a href="https://platform.claude.com/docs/en/about-claude/pricing">https://platform.claude.com/docs/en/about-claude/pricing</a></p>
 <p>Gemini：<a href="https://ai.google.dev/gemini-api/docs/pricing">https://ai.google.dev/gemini-api/docs/pricing</a> · <a href="https://ai.google.dev/gemini-api/docs/changelog">https://ai.google.dev/gemini-api/docs/changelog</a></p>
 <p>ChatGPT：<a href="https://developers.openai.com/api/docs/pricing">https://developers.openai.com/api/docs/pricing</a></p>
 <p>Qwen：<a href="https://help.aliyun.com/zh/model-studio/model-pricing">https://help.aliyun.com/zh/model-studio/model-pricing</a> · <a href="https://help.aliyun.com/zh/model-studio/context-cache">https://help.aliyun.com/zh/model-studio/context-cache</a> · <a href="https://help.aliyun.com/zh/model-studio/batch-interfaces-compatible-with-openai">https://help.aliyun.com/zh/model-studio/batch-interfaces-compatible-with-openai</a> · <a href="https://help.aliyun.com/zh/model-studio/prime-mode">https://help.aliyun.com/zh/model-studio/prime-mode</a> · <a href="https://help.aliyun.com/zh/model-studio/newly-released-models">https://help.aliyun.com/zh/model-studio/newly-released-models</a></p>
@@ -6053,7 +6053,7 @@
     const vendors = [
   {
     "name": "Claude",
-    "summary": "Anthropic / 美元计价，已按 2026-12-07 官方汇率约算人民币",
+    "summary": "Anthropic / 美元计价，按 2026-12-18 最近工作日官方汇率约算人民币",
     "region": "美元 + 约人民币",
     "models": [
       {
@@ -6187,20 +6187,56 @@
   },
   {
     "name": "Gemini",
-    "summary": "Google / 美元计价，已按 2026-12-07 官方汇率约算人民币",
+    "summary": "Google / 美元计价，按 2026-12-18 最近工作日官方汇率约算人民币",
     "region": "美元 + 约人民币",
     "models": [
       {
         "tier": "旗舰档",
-        "name": "Gemini 4 Argon（最新发布）",
+        "name": "Gemini 4 Carbon（最新发布）",
         "input": "$4 / 约 ¥26.83",
         "output": "$20 / 约 ¥134.15",
         "cache": "上下文缓存 $0.2 / 约 ¥1.34",
         "batch": "5折（Flex：输入 $2 / 输出 $10 / 缓存 $0.1）",
-        "core": "复杂软件工程、数学与科学推理、长程自主 Agent；支持最长 1M 输出。",
+        "core": "复杂软件工程、数学与科学推理、长程自主 Agent；支持 1M 上下文和最长 1M 输出。",
         "scene": "高难代码、科研推理与多步 Agent 任务。",
-        "note": "2026-12-01 起正式价；当前不提供免费层。",
-        "source": "https://ai.google.dev/gemini-api/docs/pricing"
+        "note": "Gemini 4 Argon 已于 2026-12-15 停止新项目调用，原请求路由至此型号；当前不提供免费层。",
+        "source": "https://aistudio.google.com/docs/whats-new-gemini-4-carbon"
+      },
+      {
+        "tier": "主力高速档",
+        "name": "Gemini 4 Neon（最新发布）",
+        "input": "$3 / 约 ¥20.12",
+        "output": "$15 / 约 ¥100.59",
+        "cache": "上下文缓存 $0.15 / 约 ¥1.01",
+        "batch": "5折（输入 $1.5 / 输出 $7.5 / 缓存 $0.075）",
+        "core": "1M 上下文与最长 1M 输出，支持可调思考、复杂软件工程和多模态知识工作。",
+        "scene": "高频复杂编程、研究与多步骤 Agent。",
+        "note": "付费层可用；默认 high 思考档，支持 low / medium / high / xhigh。",
+        "source": "https://aistudio.google.com/docs/whats-new-gemini-4-neon"
+      },
+      {
+        "tier": "轻量主力档",
+        "name": "Gemini 4 Hydrogen（最新发布）",
+        "input": "$1.5 / 约 ¥10.06",
+        "output": "$7.5 / 约 ¥50.30",
+        "cache": "上下文缓存 $0.075 / 约 ¥0.50",
+        "batch": "5折（输入 $0.75 / 输出 $3.75 / 缓存 $0.0375）",
+        "core": "1M 上下文与最长 1M 输出，面向日常编程和 Agent 工作流的速度与效率平衡。",
+        "scene": "日常编码、批量知识工作与成本敏感型 Agent。",
+        "note": "付费层价；免费层提供受限访问，缓存仅提供服务端上下文缓存。",
+        "source": "https://aistudio.google.com/docs/pricing#gemini-4-hydrogen"
+      },
+      {
+        "tier": "历史/路由对照档",
+        "name": "Gemini 4 Argon（2026-12-15 已弃用，转 Carbon）",
+        "input": "$4 / 约 ¥26.82",
+        "output": "$20 / 约 ¥134.12",
+        "cache": "路由后按 Carbon：$0.2 / 约 ¥1.34",
+        "batch": "路由后按 Carbon：5折（输入 $2 / 输出 $10 / 缓存 $0.1）",
+        "core": "旧模型 ID 已弃用；既有项目请求由 Gemini 4 Carbon 服务。",
+        "scene": "存量接入迁移与成本对照；新项目改用 Carbon 或 Neon。",
+        "note": "新项目无法调用 Argon；本卡保留历史价格与路由说明。",
+        "source": "https://aistudio.google.com/docs/deprecations"
       },
       {
         "tier": "旗舰档",
@@ -6301,7 +6337,7 @@
   },
   {
     "name": "ChatGPT",
-    "summary": "OpenAI / 美元计价，已按 2026-12-07 官方汇率约算人民币",
+    "summary": "OpenAI / 美元计价，按 2026-12-18 最近工作日官方汇率约算人民币",
     "region": "美元 + 约人民币",
     "models": [
       {
@@ -6419,7 +6455,7 @@
   },
   {
     "name": "Qwen",
-    "summary": "阿里云百炼 / 国内人民币（2026-12-07 复核）",
+    "summary": "阿里云百炼 / 国内人民币（2026-12-21 复核）",
     "region": "国内人民币",
     "models": [
       {
@@ -6556,7 +6592,7 @@
   },
   {
     "name": "DeepSeek",
-    "summary": "DeepSeek 官方 / 2026-12-07 复核",
+    "summary": "DeepSeek 官方 / 2026-12-21 复核",
     "region": "国内人民币",
     "models": [
       {
@@ -6599,7 +6635,7 @@
   },
   {
     "name": "Kimi",
-    "summary": "月之暗面 / 国内人民币（2026-12-07 复核）",
+    "summary": "月之暗面 / 国内人民币（2026-12-21 复核）",
     "region": "国内人民币",
     "models": [
       {
@@ -6677,9 +6713,45 @@
   },
   {
     "name": "MiniMax",
-    "summary": "MiniMax / 国内人民币（2026-12-07 复核）",
+    "summary": "MiniMax / 国内人民币（2026-12-21 复核）",
     "region": "国内人民币",
     "models": [
+      {
+        "tier": "旗舰档",
+        "name": "MiniMax-M4（最新发布）",
+        "input": "¥5.00",
+        "output": "¥20.00",
+        "cache": "读取 ¥0.30",
+        "batch": "/",
+        "core": "官方当前旗舰语言模型，适合复杂文本、代码与 Agent 工作流。",
+        "scene": "高质量内容生产、工程协作与复杂任务编排。",
+        "note": "当前公开按量价表未列单独 Batch 机制；以控制台实际可用性为准。",
+        "source": "https://platform.minimax.cn/docs/pricing/overview"
+      },
+      {
+        "tier": "主力高速档",
+        "name": "MiniMax-M4-Highspeed（最新发布）",
+        "input": "¥10.00",
+        "output": "¥40.00",
+        "cache": "读取 ¥0.60",
+        "batch": "/",
+        "core": "M4 高速服务层，面向低延迟的复杂文本、代码与 Agent 任务。",
+        "scene": "实时交互、在线编程辅助和响应速度优先的业务。",
+        "note": "按官方当前语言模型价表；未列单独 Batch 机制。",
+        "source": "https://platform.minimax.cn/docs/pricing/overview"
+      },
+      {
+        "tier": "轻量主力档",
+        "name": "MiniMax-M3.1-Flash（最新发布）",
+        "input": "¥1.00",
+        "output": "¥4.00",
+        "cache": "读取 ¥0.10",
+        "batch": "/",
+        "core": "低成本、高吞吐的通用语言模型。",
+        "scene": "批量内容、摘要、分类和高频对话。",
+        "note": "当前公开按量价表未列单独 Batch 机制。",
+        "source": "https://platform.minimax.cn/docs/pricing/overview"
+      },
       {
         "tier": "旗舰档",
         "name": "MiniMax-M3",
@@ -6731,9 +6803,21 @@
   },
   {
     "name": "GLM",
-    "summary": "智谱 / 国内人民币（2026-12-07 复核）",
+    "summary": "智谱 / 国内人民币（2026-12-21 复核）",
     "region": "国内人民币",
     "models": [
+      {
+        "tier": "旗舰档",
+        "name": "GLM-5.4（最新发布）",
+        "input": "¥8",
+        "output": "¥28",
+        "cache": "读取 ¥2；存储限时免费",
+        "batch": "/（当前 Batch 清单不含此型号；清单内模型5折）",
+        "core": "1M 上下文、128K 最大输出，图像、视频、文件与文本输入，支持复杂 Agent 与视觉编程。",
+        "scene": "复杂软件工程、多模态知识工作、科学推理和长程任务。",
+        "note": "2026-12-02 API 上线；官方当前 API 价表与 GLM-5.3 同档。",
+        "source": "https://docs.bigmodel.cn/cn/guide/start/pricing"
+      },
       {
         "tier": "旗舰档",
         "name": "GLM-5.3",
@@ -6821,7 +6905,7 @@
   },
   {
     "name": "MiMo",
-    "summary": "小米 MiMo / 国内人民币（2026-12-07 复核）",
+    "summary": "小米 MiMo / 国内人民币（2026-12-21 复核）",
     "region": "国内人民币",
     "models": [
       {
@@ -6948,7 +7032,7 @@
   },
   {
     "name": "Doubao",
-    "summary": "火山引擎 / 国内人民币（2026-12-07 复核）",
+    "summary": "火山引擎 / 国内人民币（2026-12-21 复核）",
     "region": "国内人民币",
     "models": [
       {
